@@ -1,0 +1,674 @@
+/* =======================================================
+   ESTILOS GERAIS
+======================================================= */
+
+:root {
+    --bg: #f6f8fa;
+    --card: #ffffff;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --logo-color: #ff631b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100vh;
+}
+
+body {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    margin: 0;
+    background: var(--bg);
+    color: #111;
+    padding-top: 70px;
+    height: 100vh;
+}
+
+/* =======================================================
+   LOGIN / CADASTRO
+======================================================= */
+.bg-colour {
+    background: url(../img/bg-login.svg);
+    max-height: 100%;
+}
+
+.card-form {
+    position: relative;
+    width: 100%;
+    max-height: calc(100vh - 70px);
+    height: 100vh;
+}
+
+.form {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.5);
+    background-color: white;
+    width: 22vw;
+    min-width: 300px;
+    margin: auto;
+    text-align: center;
+    align-self: center;
+}
+
+.text-form {
+    color: var(--accent);
+    font-size: 1.5vw;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.link-form {
+    font-size: 0.9vw;
+    margin-bottom: 18px;
+}
+
+.btn-login {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-login input {
+    background-color: var(--accent);
+    color: white;
+    font-size: 20px;
+}
+
+.btn-login input:hover {
+    background-color: var(--logo-color);
+}
+
+/* =======================================================
+   NAVBAR / CABEÇALHO
+======================================================= */
+.menu-logo a {
+    display: flex;
+    /* coloca os itens lado a lado */
+    align-items: center;
+    /* alinha verticalmente no centro */
+    text-decoration: none;
+    /* remove o sublinhado do link */
+}
+
+.menu-logo img {
+    scale: 1.2;
+    margin: auto 10px;
+    /* espaço entre a imagem e o texto */
+}
+
+.menu-logo p {
+    margin: 0;
+    /* remove margem padrão do <p> */
+    font-size: 1.2rem;
+    /* tamanho opcional do texto */
+}
+
+.bi-box-arrow-left {
+    scale: 1.3;
+}
+
+.btn-sair:hover {
+    color: #fff;
+    background-color: var(--logo-color);
+}
+
+.btn-sair {
+    margin-left: 20px;
+}
+
+.navbar-nav {
+    gap: 10px;
+}
+
+/* Estilo base do link */
+.nav-link {
+    position: relative;
+    color: #000;
+    /* cor do texto */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Linha "invisível" que ficará sob o texto */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--logo-color);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+#barraLaranja::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--logo-color);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+#barraLaranja:hover::after{
+    width: 96%;
+}
+
+/* Efeito hover: linha cresce do centro para as pontas */
+.nav-link:hover::after {
+    width: 96%;
+}
+
+.menu-sup {
+    background-color: var(--accent);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1030;
+}
+
+.general-text {
+    color: red;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+
+
+.dropdown-item {
+    color: var(--accent);
+}
+.dropdown-item:hover {
+    color: var(--logo-color);
+}
+.dropdown-item:active {
+    color: var(--white);
+}
+
+/* =======================================================
+   Gráficos
+======================================================= */
+
+.modal-header {
+    color: white;
+    background-color: var(--logo-color);
+}
+.modal-header h4 {
+    font-size: 20px;
+}
+
+/* =======================================================
+   LAYOUT DO CONTEÚDO
+======================================================= */
+.container,
+.feed-user {
+    max-width: 900px;
+    margin: 10px auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.feed-scroll {
+    max-height: calc(100vh - 118px);
+    /* 100vh menos o espaço do header + perfil */
+    overflow-y: auto;
+    padding: 16px;
+    margin-bottom: 0px !important;
+}
+
+
+.container-fluid {
+    max-width: 1300px;
+}
+
+.col-md-3 {
+    margin-top: 16px;
+}
+
+/* =======================================================
+   FORMULÁRIOS E SEÇÕES
+======================================================= */
+.subTit {
+    padding-top: 50px;
+    padding-left: 50px;
+    width: 100vw;
+}
+
+.subTit form {
+    padding-top: 50px;
+    padding-left: 50px;
+    width: 50vw;
+}
+
+.tabela {
+    padding-top: 50px;
+    padding-left: 5%;
+    padding-right: 5%;
+    width: 100vw;
+}
+
+#novo {
+    padding-left: 80%;
+    width: 90%;
+}
+
+/* =======================================================
+   CARD GENÉRICO
+======================================================= */
+
+.card {
+    background: var(--card);
+    border: none;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.3);
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* =======================================================
+   ELEMENTOS INTERNOS
+======================================================= */
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e2e8f0, #fff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    color: #9aa4b2;
+}
+
+.info {
+    flex: 2;
+}
+
+.handle {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.name {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.bio {
+    margin-top: 10px;
+    color: var(--muted);
+    line-height: 1.5;
+    word-wrap: break-word;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.btn {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    background: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn.btn-azul {
+    background: var(--accent);
+    color: #fff;
+    border: 1px solid white;
+}
+
+.btn.btn-like {
+    background: white;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+}
+
+.btn.btn-liked {
+    background: var(--accent);
+    color: #fff;
+    border: 1px solid white;
+}
+
+.btn.btn-like:hover {
+    background: white;
+    color: #000;
+    border-color: var(--accent);
+}
+
+.btn-edit-post {
+    margin-bottom: 10px;
+}
+
+
+article.card-post {
+    padding: 24px;
+    padding-left: 40px;
+}
+
+.btn.btn-like.btn-edit {
+    min-width: 141px;
+
+}
+
+.btn.btn-orange {
+    color: white;
+}
+
+.dropdown {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial !important;
+}
+
+
+.dropdown-toggle::after {
+    display: none;
+}
+
+.btn.btn-like.btn-excluir {
+    background-color: rgb(228, 72, 72);
+}
+
+.btn.btn-comment {
+    border-color: rgb(160, 160, 160)
+}
+
+.btn.btn-comment:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.btn.btn-cancelar {
+    color: #fff;
+    background-color: rgb(228, 72, 72);
+}
+
+.btn.btn-salvar {
+    color: #fff;
+    background-color: var(--accent);
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.meta {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 14px;
+    /*adicionei*/
+    display: flex;
+    /*adicionei*/
+    /*===== Foi necessário dividir esta parte do index em várias divs. Para manter a visualização, editei esta parte. Gustavo =========*/
+    justify-content: flex-start;
+    /*adicionei*/
+    align-items: center;
+    /*adicionei*/
+    gap: 5px;
+}
+
+.post-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* =======================================================
+   FEED PRINCIPAL
+======================================================= */
+.bg-main-feed {
+    background: url(../img/bg-main-feed.svg);
+}
+
+.d-grid {
+    margin-bottom: 10px;
+}
+
+.bi-plus-circle {
+    scale: 1.2;
+    color: var(--accent);
+}
+
+.btn-nova-hist {
+    border-color: rgb(222, 226, 230);
+}
+
+.btn-nova-hist:hover {
+    .bi-plus-circle {
+        color: var(--logo-color);
+    }
+}
+
+.card-body {
+    padding: 0;
+}
+
+.feed-scroll {
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    min-height: calc(100vh - 94px);
+}
+
+.feed-scroll .card {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.feed-scroll .card:hover {
+    background: #f5f5f5;
+}
+
+/* =======================================================
+   FEED PESSOAL
+======================================================= */
+.bg-perfil {
+    background: url(../img/bg-main-feed.svg);
+}
+
+.feed-user h2 {
+    color: var(--accent);
+    font-weight: 700;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 6px;
+    background: white;
+}
+
+.feed-user .card {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.feed-user .card:hover {
+    background: #f5f5f5;
+}
+
+.principal {
+    overflow: auto;
+    height: calc(100vh - 70px);
+    /* ocupa o restante da tela abaixo do menu */
+}
+
+.btn-excluir-post {
+    color: var(--logo-color);
+}
+
+.btn-excluir-post:hover {
+    color: var(--logo-color);
+}
+
+.btn-editar-post {
+    color: var(--accent);
+}
+
+.btn-editar-post:hover {
+    color: var(--accent);
+}
+
+/* =======================================================
+   PESQUISA (AUTOCOMPLETE)
+======================================================= */
+
+#resultadoPesquisa {
+    position: absolute;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 250px;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 4px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.45);
+    display: none;
+    /* começa escondido */
+    z-index: 10;
+}
+
+#resultadoPesquisa a {
+    display: block;
+    padding: 8px 10px;
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #eee;
+}
+
+#resultadoPesquisa a:hover {
+    background: #f2f2f2;
+}
+
+.bi-search {
+    color: var(--accent);
+}
+
+/* =======================================================
+   MODAIS
+======================================================= */
+
+.modal-backdrop {
+    opacity: 0.2 !important;
+    /* opacidade dos modais */
+}
+
+
+
+/* =======================================================
+   RESPONSIVIDADE
+======================================================= */
+
+@media (max-width: 600px) {
+    .card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px;
+    }
+
+    .avatar {
+        width: 80px;
+        height: 80px;
+        font-size: 30px;
+    }
+
+    .name {
+        font-size: 18px;
+    }
+
+    .container,
+    .feed-user {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    .nav-link {
+        margin-bottom: 20px;
+    }
+
+    .form h1 {
+        font-size: 5vw;
+    }
+}
+
+/* ===============================================================
+        TOAST
+==================================================================*/
+
+.toast-container {
+    top: 20px !important;
+    z-index: 1080 !important;
+}
+
+.toast {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0);
+    border-radius: 0.5rem;
+    font-size: 0.95rem;
+}
+
+/* =======================================================
+   COMENTÁRIOS
+======================================================= */
+.comentar {
+    justify-content: flex-end;
+    margin-bottom: 20px;
+    margin-right: 20px;
+}
+
+.comentario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+    margin: 0 10px;
+    margin-bottom: 10px;
+    border-left: 2px solid var(--logo-color);
+}
+
+.comentario .meta {
+    margin: 0px;
+    max-width: 90px;
+    flex-wrap: wrap;
+}
+
+.comentario .meta .num-like {
+    margin-left: 5px;
+}
+
+.comentario-content {
+    font-size: 14px;
+    max-width: 320px;
+}
