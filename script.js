@@ -646,3 +646,61 @@ $(document).ready(function () {
         });
     }
 });
+
+
+let pagina = 1;
+let carregando = false;
+let acabou = false;
+
+dadosSent = document.getElementById("sentinela").dataset.feed;
+
+const observer = new IntersectionObserver(entries => {
+
+    if (acabou) return;
+
+    if (entries[0].isIntersecting && !carregando) {
+        carregarMaisPosts(dadosSent);
+    }
+});
+
+observer.observe(document.getElementById("sentinela"));
+
+
+function carregarMaisPosts(dadosSent) {
+
+    if (acabou) return;
+    
+    carregando = true;
+    pagina++;
+
+    fetch(`atualizaFeed.php?pagina=${pagina}&arroba=${dadosSent}`)
+        .then(res => res.text())
+        .then(html => {
+
+            if(html.trim() === "FIM"){
+                acabou = true;
+                carregando = false;
+
+                document.getElementById("feed-container").insertAdjacentHTML("beforeend",
+                    `<div class='card mb-4 border-0' id='fim'>
+                        <div class='card-body'>
+                            <div class='info'>
+                                <h6 class='name text-center text-muted'>Você já viu tudo!</h6>
+                            </div>
+                        </div>
+                    </div>`);
+
+                observer.disconnect();
+            
+                return;
+
+            }
+
+        document.getElementById("feed-container").insertAdjacentHTML("beforeend", html);
+        carregando = false;
+        
+        })
+        .catch(err => {console.error(err);
+                         carregando = false
+                });
+}

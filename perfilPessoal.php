@@ -139,6 +139,8 @@ include_once "./templates/head.php";
                     </div>
             </article>
         <?php } ?>
+        <div id="feed-container"></div>
+        <div id="sentinela" data-feed="<?php echo $_SESSION['user']->idusuario; ?>"></div>
     </section>
 
     <!-- Modal de edição do perfil -->

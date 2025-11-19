@@ -164,7 +164,12 @@ include_once './templates/head.php';
                         </div>
                     </div>
                 <?php } ?>
+
+                <div id="feed-container"></div>
+                <div id="sentinela" data-feed="feed"></div>
+
             </div>
+
 
             <!-- =================== COLUNA DIREITA - PESQUISA E NOVA HISTÓRIA =================== -->
             <div class="col-12 col-md-3 mb-4">
