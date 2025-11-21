@@ -30,6 +30,7 @@ $paginaAtual = basename($_SERVER['PHP_SELF']);
               </a>
             </li>
 
+
             <li class="nav-item">
               <a class="nav-link active" href="perfilPessoal.php">
                 <i class="bi bi-person-circle"></i> Meu Perfil
@@ -37,24 +38,28 @@ $paginaAtual = basename($_SERVER['PHP_SELF']);
             </li>
 
             <?php
-            if ($_SESSION['user']->perfil == "adm") { ?>
+            if ($_SESSION['user']->perfil == "adm" && $paginaAtual === "perfilPessoal.php") { ?>
 
               <li class="nav-item dropdown" id="barraLaranja">
                 <a class="nav-link active dropdown-toggle" href="" id="navbarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
                   <i class="bi bi-gear-fill"></i> Analytics ▾
                 </a>
-                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                <ul class="dropdown-menu nav-analytics dropdown-menu-end" aria-labelledby="navbarDropdown">
                   <li>
                     <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#modalAnalisePost" href="">Publicações por usuário</a>
+                    <a class="btn-pdf" href="pdfPost.php" target="blank">PDF</a>
                   </li>
                   <li>
                     <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#modalAnaliseComent" href="">Comentários por usuário</a>
+                    <a class="btn-pdf" href="pdfComent.php" target="blank">PDF</a>
                   </li>
                   <li>
                     <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#modalAnaliseLikeComent" href="">Likes em comentários</a>
+                    <a class="btn-pdf" href="pdfLikeCom.php" target="blank">PDF</a>
                   </li>
                   <li>
                     <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#modalAnaliseLikePost" href="">Likes em publicações</a>
+                    <a class="btn-pdf" href="pdfLikePost.php" target="blank">PDF</a>
                   </li>
                 </ul>
               </li>

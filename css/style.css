@@ -184,7 +184,30 @@ body {
     margin-bottom: 15px;
 }
 
+.nav-analytics {
+    min-width: 240px;
+}
 
+.nav-analytics li {
+    display: flex;
+    margin-bottom: 5px;
+}
+.btn-pdf {
+    color: white;
+    text-transform: none;
+    text-decoration: none;
+    background: firebrick;
+    padding: 3px 5px;
+    margin-right: 5px;
+    border-radius: 8px;
+    border: 1px solid firebrick;
+    transition: all 0.3s ease;
+}
+
+.btn-pdf:hover {
+    background: white;
+    color: firebrick;
+}
 
 .dropdown-item {
     color: var(--accent);
@@ -385,7 +408,7 @@ article.card-post {
     padding-left: 40px;
 }
 
-.btn.btn-like.btn-edit {
+.btn-edit {
     min-width: 141px;
 
 }

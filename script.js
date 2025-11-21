@@ -424,7 +424,7 @@ $(document).ready(function () {
                 var chart = new google.visualization.PieChart(chart_div);
                 google.visualization.events.addListener(chart, 'ready', function () {
                     chart_div.innerHTML = '<img src="' + chart.getImageURI() + '">';
-                    console.log(chart_div.innerHTML);
+                    //console.log(chart_div.innerHTML);
 
                 });
                 chart.draw(data, options);
@@ -495,7 +495,7 @@ $(document).ready(function () {
                 var chart = new google.visualization.PieChart(chart_div);
                 google.visualization.events.addListener(chart, 'ready', function () {
                     chart_div.innerHTML = '<img src="' + chart.getImageURI() + '">';
-                    console.log(chart_div.innerHTML);
+                    //console.log(chart_div.innerHTML);
 
                 });
                 chart.draw(data, options);
@@ -566,7 +566,7 @@ $(document).ready(function () {
                 var chart = new google.visualization.PieChart(chart_div);
                 google.visualization.events.addListener(chart, 'ready', function () {
                     chart_div.innerHTML = '<img src="' + chart.getImageURI() + '">';
-                    console.log(chart_div.innerHTML);
+                    //console.log(chart_div.innerHTML);
 
                 });
                 chart.draw(data, options);
@@ -638,7 +638,7 @@ $(document).ready(function () {
                 var chart = new google.visualization.PieChart(chart_div);
                 google.visualization.events.addListener(chart, 'ready', function () {
                     chart_div.innerHTML = '<img src="' + chart.getImageURI() + '">';
-                    console.log(chart_div.innerHTML);
+                    //console.log(chart_div.innerHTML);
 
                 });
                 chart.draw(data, options);

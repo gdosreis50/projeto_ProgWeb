@@ -38,7 +38,7 @@ if (isset($_POST['arroba'])) {
     }
 } else if (!isset($_SESSION['user'])) {
 
-    $_SESSION['msg'] = "Faça login para acessar esta página!";
+    //$_SESSION['msg'] = "Faça login para acessar esta página!";
     header("Location: login.php");
     exit;
 }
